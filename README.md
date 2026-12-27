@@ -34,8 +34,6 @@ npx wrangler deploy
 | Assets directory | `dist` |
 | Node.js version | `22` |
 
-`public/_redirects` remains in the build output as a fallback for hosts that honor Pages-style redirects.
-
 ## Contact form
 
 The inquiry form validates in the browser and opens a pre-filled `mailto:hello@tekmil.dev` draft. There is no backend endpoint.
