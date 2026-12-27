@@ -1,6 +1,6 @@
 # Tekmil
 
-Marketing site for [Tekmil](https://tekmil.dev), a full-stack engineering studio. The app is a static Vite + React + TypeScript build and can be hosted on Cloudflare Pages with no server runtime.
+Marketing site for [Tekmil](https://tekmil.dev), a full-stack engineering studio. The app is a static Vite + React + TypeScript build and can be hosted on Cloudflare Workers Static Assets with no server runtime.
 
 ## Local development
 
@@ -18,17 +18,23 @@ npm run preview
 
 The production files are written to `dist`.
 
-## Cloudflare Pages
+## Cloudflare Workers Static Assets
+
+```bash
+npm run build
+npx wrangler deploy
+```
+
+`wrangler.jsonc` uploads `dist` and serves `index.html` for unknown paths (`not_found_handling`: `single-page-application`).
 
 | Setting | Value |
 | --- | --- |
-| Framework preset | None / Vite |
 | Build command | `npm run build` |
-| Build output directory | `dist` |
-| Root directory | `/` |
+| Deploy command | `npx wrangler deploy` |
+| Assets directory | `dist` |
 | Node.js version | `22` |
 
-`public/_redirects` sends unknown paths to `index.html` so client-side routing stays intact if it is added later.
+`public/_redirects` remains in the build output as a fallback for hosts that honor Pages-style redirects.
 
 ## Contact form
 
