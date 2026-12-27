@@ -1,0 +1,234 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-ink: #0b0c0a;
+  --color-ink-2: #11130f;
+  --color-panel: #161814;
+  --color-panel-2: #1c1f19;
+  --color-line: rgb(237 230 214 / 0.1);
+  --color-line-strong: rgb(237 230 214 / 0.18);
+  --color-paper: #ede6d6;
+  --color-muted: #9c9588;
+  --color-amber: #e0a45a;
+  --color-amber-2: #f0c48a;
+  --color-emerald: #4fbf9a;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: rgb(224 164 90 / 0.28);
+  color: var(--color-paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: 3px;
+}
+
+section[id],
+#top {
+  scroll-margin-top: 5.5rem;
+}
+
+.site-grid {
+  background-image:
+    linear-gradient(rgb(237 230 214 / 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(237 230 214 / 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+  background-position: center top;
+}
+
+.site-noise {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.hairline {
+  border-color: var(--color-line);
+}
+
+.display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.03em;
+}
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-amber);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.7rem 1.15rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.btn.hidden {
+  display: none;
+}
+
+@media (width >= 48rem) {
+  .btn.md\:inline-flex {
+    display: inline-flex;
+  }
+}
+
+.btn-primary {
+  background: var(--color-amber);
+  color: #1a140c;
+}
+
+.btn-primary:hover {
+  background: var(--color-amber-2);
+}
+
+.btn-ghost {
+  border: 1px solid var(--color-line-strong);
+  color: var(--color-paper);
+  background: rgb(237 230 214 / 0.02);
+}
+
+.btn-ghost:hover {
+  border-color: rgb(224 164 90 / 0.55);
+  color: var(--color-amber-2);
+}
+
+.field {
+  width: 100%;
+  min-height: 2.85rem;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 0.7rem;
+  background: rgb(11 12 10 / 0.7);
+  color: var(--color-paper);
+  padding: 0.7rem 0.9rem;
+  font: inherit;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.field:hover,
+.field:focus {
+  border-color: rgb(224 164 90 / 0.55);
+  background: rgb(11 12 10 / 0.95);
+}
+
+.field[aria-invalid="true"] {
+  border-color: #d27a5a;
+}
+
+textarea.field {
+  min-height: 8.5rem;
+  resize: vertical;
+}
+
+html[lang="fa"] {
+  --font-sans: "Vazirmatn", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Vazirmatn", "IBM Plex Sans", sans-serif;
+  --font-mono: "Vazirmatn", "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html[lang="ar"] {
+  --font-sans: "IBM Plex Sans Arabic", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "IBM Plex Sans Arabic", "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Sans Arabic", "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html[dir="rtl"] body {
+  font-family: var(--font-sans);
+}
+
+html[dir="rtl"] .display {
+  letter-spacing: 0;
+  line-height: 1.28;
+}
+
+html[dir="rtl"] .kicker {
+  font-family: var(--font-sans);
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+html[dir="rtl"] .btn,
+html[dir="rtl"] .field {
+  letter-spacing: 0;
+}
+
+select.field {
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #9c9588 50%),
+    linear-gradient(135deg, #9c9588 50%, transparent 50%);
+  background-position:
+    calc(100% - 18px) calc(50% - 3px),
+    calc(100% - 12px) calc(50% - 3px);
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+  padding-inline-end: 2.2rem;
+}
+
+html[dir="rtl"] select.field {
+  background-position:
+    18px calc(50% - 3px),
+    12px calc(50% - 3px);
+}
+
+select.field option {
+  background: #161814;
+  color: #ede6d6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
