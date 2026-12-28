@@ -14,7 +14,7 @@ export type NavKey = (typeof NAV_HREFS)[number]["key"];
 export const SERVICE_IDS = ["crm", "commerce", "saas", "apis"] as const;
 export type ServiceId = (typeof SERVICE_IDS)[number];
 
-export const WORK_FILTER_IDS = ["all", "crm", "commerce", "platforms"] as const;
+export const WORK_FILTER_IDS = ["all", "crm", "commerce", "platforms", "websites"] as const;
 export type WorkFilter = (typeof WORK_FILTER_IDS)[number];
 export type WorkCategory = Exclude<WorkFilter, "all">;
 
@@ -23,6 +23,7 @@ export const PROJECT_IDS = [
   "kral-mode",
   "donyaye-bazr",
   "arezou-home",
+  "goglanco",
   "mehmankhane",
   "maktabler",
 ] as const;
@@ -68,6 +69,14 @@ export const PROJECTS: Project[] = [
     image: "/projects/arezou-home.webp",
     previewHost: "arezouhome.ir",
     liveUrl: "https://arezouhome.ir",
+    privateClient: false,
+  },
+  {
+    id: "goglanco",
+    category: "websites",
+    image: "/projects/goglanco.webp",
+    previewHost: "goglanco.com",
+    liveUrl: "https://goglanco.com",
     privateClient: false,
   },
   {

@@ -109,11 +109,13 @@ export const en: Messages = {
       crm: "Enterprise & CRM",
       commerce: "E-Commerce",
       platforms: "Platforms & LMS",
+      websites: "Websites / Local Business",
     },
     categories: {
       crm: "Enterprise & CRM",
       commerce: "E-Commerce",
       platforms: "Platforms & LMS",
+      websites: "Websites / Local Business",
     },
     privateClient: "Private Client",
     livePrefix: "Live",
@@ -168,6 +170,18 @@ export const en: Messages = {
           "The live storefront is https://arezouhome.ir/.",
         ],
         stack: ["Laravel", "PHP 8.4", "Sanctum", "SvelteKit", "Tailwind CSS v4", "bits-ui", "@google/model-viewer"],
+      },
+      goglanco: {
+        name: "Goglanco",
+        summary:
+          "Tekmil's first US client: a public Next.js website for a US-based oriental and Persian rug and carpet workshop specializing in repair, cleaning, and restoration.",
+        architecture: [
+          "Public website for a US-based oriental and Persian rug and carpet workshop focused on repair, cleaning, and restoration.",
+          "Built with Next.js as Tekmil's first engagement for a client in the United States.",
+          "Contact and quote request form for inbound inquiries.",
+          "Weekend consultation booking for Saturday rug inspection and price quotes. The live site is https://goglanco.com.",
+        ],
+        stack: ["Next.js"],
       },
       mehmankhane: {
         name: "Mehmankhane",
