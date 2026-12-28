@@ -109,11 +109,13 @@ export const fa: Messages = {
       crm: "سازمانی و CRM",
       commerce: "تجارت الکترونیک",
       platforms: "پلتفرم و LMS",
+      websites: "وب‌سایت و کسب‌وکار محلی",
     },
     categories: {
       crm: "سازمانی و CRM",
       commerce: "تجارت الکترونیک",
       platforms: "پلتفرم و LMS",
+      websites: "وب‌سایت و کسب‌وکار محلی",
     },
     privateClient: "مشتری خصوصی",
     livePrefix: "زنده",
@@ -168,6 +170,18 @@ export const fa: Messages = {
           "فروشگاه زنده در https://arezouhome.ir/ در دسترس است.",
         ],
         stack: ["Laravel", "PHP 8.4", "Sanctum", "SvelteKit", "Tailwind CSS v4", "bits-ui", "@google/model-viewer"],
+      },
+      goglanco: {
+        name: "Goglanco",
+        summary:
+          "نخستین مشتری آمریکایی تکمیل: وب‌سایت عمومی Next.js برای یک کارگاه آمریکایی فرش و قالی شرقی و ایرانی با تمرکز بر تعمیر، شست‌وشو و مرمت.",
+        architecture: [
+          "وب‌سایت عمومی برای کارگاه آمریکایی فرش و قالی شرقی و ایرانی با تخصص در تعمیر، شست‌وشو و مرمت.",
+          "ساخته‌شده با Next.js به‌عنوان نخستین همکاری تکمیل با یک مشتری در ایالات متحده.",
+          "فرم تماس و درخواست برآورد قیمت برای پیام‌های ورودی.",
+          "رزرو مشاوره آخر هفته برای بازدید فرش و اعلام قیمت در روزهای شنبه. نسخه زنده در https://goglanco.com در دسترس است.",
+        ],
+        stack: ["Next.js"],
       },
       mehmankhane: {
         name: "مهمانخانه",

@@ -109,11 +109,13 @@ export const ar: Messages = {
       crm: "المؤسسات وCRM",
       commerce: "التجارة الإلكترونية",
       platforms: "المنصات وأنظمة التعلم",
+      websites: "المواقع والأعمال المحلية",
     },
     categories: {
       crm: "المؤسسات وCRM",
       commerce: "التجارة الإلكترونية",
       platforms: "المنصات وأنظمة التعلم",
+      websites: "المواقع والأعمال المحلية",
     },
     privateClient: "عميل خاص",
     livePrefix: "مباشر",
@@ -168,6 +170,18 @@ export const ar: Messages = {
           "المتجر المباشر متاح على https://arezouhome.ir/.",
         ],
         stack: ["Laravel", "PHP 8.4", "Sanctum", "SvelteKit", "Tailwind CSS v4", "bits-ui", "@google/model-viewer"],
+      },
+      goglanco: {
+        name: "Goglanco",
+        summary:
+          "أول عميل أمريكي لتكميل: موقع عام بـ Next.js لورشة أمريكية متخصصة في السجاد الشرقي والفارسي، وتشمل خدماتها الإصلاح والتنظيف والترميم.",
+        architecture: [
+          "موقع عام لورشة أمريكية للسجاد الشرقي والفارسي متخصصة في الإصلاح والتنظيف والترميم.",
+          "بُني بـ Next.js في أول تعاون لتكميل مع عميل في الولايات المتحدة.",
+          "نموذج تواصل وطلب عرض سعر للاستفسارات الواردة.",
+          "حجز استشارة في عطلة نهاية الأسبوع لفحص السجاد وتقديم عرض سعر يوم السبت. الموقع المباشر هو https://goglanco.com.",
+        ],
+        stack: ["Next.js"],
       },
       mehmankhane: {
         name: "مهمانخانه",
