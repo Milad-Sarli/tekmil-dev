@@ -1,0 +1,31 @@
+/* Self-hosted Fontsource faces. Family names match the previous Google Fonts CSS. */
+
+/* Fraunces: display type inherits 400; omitting 400 maps it to 500, as with the previous Google Fonts set. */
+@import "@fontsource/fraunces/latin-500.css";
+@import "@fontsource/fraunces/latin-ext-500.css";
+
+/* IBM Plex Sans: 400 body copy, 500 buttons and medium labels. */
+@import "@fontsource/ibm-plex-sans/latin-400.css";
+@import "@fontsource/ibm-plex-sans/latin-ext-400.css";
+@import "@fontsource/ibm-plex-sans/latin-500.css";
+@import "@fontsource/ibm-plex-sans/latin-ext-500.css";
+
+/* IBM Plex Mono: kickers, labels, and stack chips. */
+@import "@fontsource/ibm-plex-mono/latin-400.css";
+@import "@fontsource/ibm-plex-mono/latin-ext-400.css";
+
+/* IBM Plex Sans Arabic: Arabic UI, with latin subsets for mixed strings. */
+@import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-ext-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-500.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-ext-500.css";
+
+/* Vazirmatn: Persian UI, with latin subsets for mixed strings. */
+@import "@fontsource/vazirmatn/arabic-400.css";
+@import "@fontsource/vazirmatn/latin-400.css";
+@import "@fontsource/vazirmatn/latin-ext-400.css";
+@import "@fontsource/vazirmatn/arabic-500.css";
+@import "@fontsource/vazirmatn/latin-500.css";
+@import "@fontsource/vazirmatn/latin-ext-500.css";
