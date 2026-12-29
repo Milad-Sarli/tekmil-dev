@@ -3,50 +3,72 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>
       (function () {
         try {
-          var query = new URLSearchParams(location.search).get("lang");
-          var stored = localStorage.getItem("tekmil_lang");
-          var lang = query === "ar" || query === "fa" || query === "en" ? query : stored;
-          if (lang !== "ar" && lang !== "fa") lang = "en";
-          document.documentElement.lang = lang;
-          document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+          var params = new URLSearchParams(location.search);
+          var lang = params.get("lang");
+          if (lang !== "en" && lang !== "ar" && lang !== "fa") return;
+          params.delete("lang");
+          var parts = location.pathname.split("/").filter(Boolean);
+          var rest =
+            parts[0] === "ar" || parts[0] === "fa" || parts[0] === "en" ? parts.slice(1) : parts;
+          var suffix = rest.length > 0 ? rest.join("/") + "/" : "";
+          var nextPath = lang === "en" ? "/" + suffix : "/" + lang + "/" + suffix;
+          var search = params.toString();
+          location.replace(nextPath + (search ? "?" + search : "") + location.hash);
         } catch (e) {}
       })();
     </script>
-    <title>Tekmil — Full-stack engineering studio</title>
+    <!--app-head-start-->
+    <title>Tekmil | Laravel, Filament & Next.js Studio for RTL Sites</title>
     <meta
       name="description"
-      content="Tekmil is a full-stack engineering studio building custom web apps, enterprise CRMs, e-commerce platforms, and high-performance APIs for startups, agencies, and businesses in Europe, the Gulf, and worldwide."
+      content="Laravel, Filament and Next.js studio for agencies and startups. Filament admin panels, Arabic and Persian RTL sites, and MVP development."
     />
     <link rel="canonical" href="https://tekmil.dev/" />
+    <link rel="alternate" hreflang="en" href="https://tekmil.dev/" />
+    <link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/" />
+    <link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/" />
+    <link rel="alternate" hreflang="x-default" href="https://tekmil.dev/" />
     <meta name="theme-color" content="#0b0c0a" />
     <meta name="author" content="Tekmil" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://tekmil.dev/" />
     <meta property="og:site_name" content="Tekmil" />
-    <meta property="og:title" content="Tekmil — Full-stack engineering studio" />
+    <meta property="og:title" content="Tekmil | Laravel, Filament & Next.js Studio for RTL Sites" />
     <meta
       property="og:description"
-      content="Custom web apps, enterprise CRMs, e-commerce platforms, and high-performance APIs. Built for production."
+      content="Laravel, Filament and Next.js studio for agencies and startups. Filament admin panels, Arabic and Persian RTL sites, and MVP development."
     />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:locale:alternate" content="ar_AR" />
+    <meta property="og:locale:alternate" content="fa_IR" />
+    <meta property="og:image" content="https://tekmil.dev/og.jpg" />
+    <meta
+      property="og:image:alt"
+      content="Tekmil: Laravel, Filament and Next.js studio for Arabic and Persian RTL products"
+    />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Tekmil — Full-stack engineering studio" />
+    <meta name="twitter:title" content="Tekmil | Laravel, Filament & Next.js Studio for RTL Sites" />
     <meta
       name="twitter:description"
-      content="Custom web apps, enterprise CRMs, e-commerce platforms, and high-performance APIs. Built for production."
+      content="Laravel, Filament and Next.js studio for agencies and startups. Filament admin panels, Arabic and Persian RTL sites, and MVP development."
     />
-    <meta name="twitter:image" content="/og.jpg" />
+    <meta name="twitter:image" content="https://tekmil.dev/og.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="Tekmil: Laravel, Filament and Next.js studio for Arabic and Persian RTL products"
+    />
+    <!--app-head-end-->
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div id="root"><!--app-html--></div>
+    <script type="module" src="/src/entry-client.tsx"></script>
   </body>
 </html>

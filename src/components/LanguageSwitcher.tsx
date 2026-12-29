@@ -1,3 +1,4 @@
+import { switchLangPath } from "../paths";
 import { LANGS, type Lang } from "../i18n/types";
 import { useLanguage } from "../i18n/context";
 
@@ -7,8 +8,14 @@ const LABELS: Record<Lang, string> = {
   fa: "فارسی",
 };
 
-export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
-  const { lang, setLang, t } = useLanguage();
+export function LanguageSwitcher({
+  compact = false,
+  pathname,
+}: {
+  compact?: boolean;
+  pathname: string;
+}) {
+  const { lang, t } = useLanguage();
 
   return (
     <div
@@ -21,21 +28,22 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
       {LANGS.map((item) => {
         const selected = item === lang;
         return (
-          <button
+          <a
             key={item}
-            type="button"
-            className={`min-h-9 rounded-full px-2 text-[0.7rem] transition sm:px-2.5 sm:text-xs ${
+            href={switchLangPath(pathname, item)}
+            hrefLang={item}
+            lang={item}
+            className={`inline-flex min-h-9 items-center justify-center rounded-full px-2 text-[0.7rem] transition sm:px-2.5 sm:text-xs ${
               compact ? "flex-1" : ""
             } ${
               selected
                 ? "bg-[rgb(224_164_90_/_0.16)] text-[var(--color-amber-2)]"
                 : "text-[var(--color-muted)] hover:text-[var(--color-paper)]"
             }`}
-            aria-pressed={selected}
-            onClick={() => setLang(item)}
+            aria-current={selected ? "true" : undefined}
           >
             {LABELS[item]}
-          </button>
+          </a>
         );
       })}
     </div>

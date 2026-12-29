@@ -1,8 +1,193 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tekmil.dev/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/fa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/work/roham-crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/roham-crm/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/roham-crm/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/roham-crm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/roham-crm/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/work/kral-mode/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/kral-mode/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/kral-mode/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/kral-mode/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/kral-mode/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/work/donyaye-bazr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/donyaye-bazr/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/donyaye-bazr/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/donyaye-bazr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/donyaye-bazr/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/work/arezou-home/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/arezou-home/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/arezou-home/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/arezou-home/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/arezou-home/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/work/goglanco/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/goglanco/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/goglanco/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/goglanco/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/goglanco/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/work/mehmankhane/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/mehmankhane/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/mehmankhane/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/mehmankhane/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/mehmankhane/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/work/maktabler/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/maktabler/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/maktabler/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/maktabler/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/maktabler/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/work/shams-motahar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/shams-motahar/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/shams-motahar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/shams-motahar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/shams-motahar/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/ar/work/roham-crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/roham-crm/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/roham-crm/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/roham-crm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/roham-crm/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/ar/work/kral-mode/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/kral-mode/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/kral-mode/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/kral-mode/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/kral-mode/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/ar/work/donyaye-bazr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/donyaye-bazr/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/donyaye-bazr/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/donyaye-bazr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/donyaye-bazr/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/ar/work/arezou-home/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/arezou-home/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/arezou-home/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/arezou-home/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/arezou-home/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/ar/work/goglanco/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/goglanco/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/goglanco/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/goglanco/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/goglanco/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/ar/work/mehmankhane/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/mehmankhane/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/mehmankhane/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/mehmankhane/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/mehmankhane/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/ar/work/maktabler/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/maktabler/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/maktabler/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/maktabler/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/maktabler/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/ar/work/shams-motahar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/shams-motahar/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/shams-motahar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/shams-motahar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/shams-motahar/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/fa/work/roham-crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/roham-crm/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/roham-crm/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/roham-crm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/roham-crm/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/fa/work/kral-mode/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/kral-mode/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/kral-mode/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/kral-mode/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/kral-mode/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/fa/work/donyaye-bazr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/donyaye-bazr/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/donyaye-bazr/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/donyaye-bazr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/donyaye-bazr/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/fa/work/arezou-home/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/arezou-home/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/arezou-home/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/arezou-home/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/arezou-home/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/fa/work/goglanco/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/goglanco/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/goglanco/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/goglanco/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/goglanco/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/fa/work/mehmankhane/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/mehmankhane/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/mehmankhane/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/mehmankhane/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/mehmankhane/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/fa/work/maktabler/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/maktabler/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/maktabler/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/maktabler/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/maktabler/" />
+  </url>
+  <url>
+    <loc>https://tekmil.dev/fa/work/shams-motahar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tekmil.dev/work/shams-motahar/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tekmil.dev/ar/work/shams-motahar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tekmil.dev/fa/work/shams-motahar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tekmil.dev/work/shams-motahar/" />
   </url>
 </urlset>

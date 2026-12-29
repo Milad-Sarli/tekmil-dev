@@ -1,13 +1,11 @@
 import { useEffect } from "react";
-import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
-import { Hero } from "./components/Hero";
-import { Process } from "./components/Process";
-import { Services } from "./components/Services";
-import { Stack } from "./components/Stack";
-import { Work } from "./components/Work";
 import { LanguageProvider } from "./i18n/LanguageProvider";
+import { CaseStudyPage } from "./pages/CaseStudyPage";
+import { HomePage } from "./pages/HomePage";
+import { NotFoundPage } from "./pages/NotFoundPage";
+import { parseRoute } from "./paths";
 
 function scrollToHash() {
   const id = window.location.hash.replace("#", "");
@@ -15,7 +13,11 @@ function scrollToHash() {
   document.getElementById(id)?.scrollIntoView();
 }
 
-export default function App() {
+export default function App({ url }: { url?: string }) {
+  const pathname = url ?? (typeof window === "undefined" ? "/" : window.location.pathname);
+  const route = parseRoute(pathname);
+  const onHome = route.kind === "home";
+
   useEffect(() => {
     const frame = window.requestAnimationFrame(scrollToHash);
     const timeout = window.setTimeout(scrollToHash, 320);
@@ -29,19 +31,16 @@ export default function App() {
   }, []);
 
   return (
-    <LanguageProvider>
+    <LanguageProvider lang={route.lang}>
       <div className="site-grid relative min-h-svh bg-[var(--color-ink)]">
         <div className="site-noise" aria-hidden="true" />
-        <Header />
+        <Header pathname={route.kind === "notFound" ? pathname : route.path} onHome={onHome} />
         <main id="main">
-          <Hero />
-          <Services />
-          <Work />
-          <Stack />
-          <Process />
-          <Contact />
+          {route.kind === "home" ? <HomePage /> : null}
+          {route.kind === "case" ? <CaseStudyPage project={route.project} /> : null}
+          {route.kind === "notFound" ? <NotFoundPage /> : null}
         </main>
-        <Footer />
+        <Footer onHome={onHome} />
       </div>
     </LanguageProvider>
   );

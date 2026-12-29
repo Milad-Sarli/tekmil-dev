@@ -1,0 +1,36 @@
+# Tekmil
+
+> Full-stack engineering studio founded by Milad Sarli. Tekmil builds Laravel, Filament, Next.js, and SvelteKit products for agencies and startups, including Arabic and Persian RTL websites.
+
+Tekmil is a remote studio. Contact: hello@tekmil.dev
+Site: https://tekmil.dev
+GitHub: https://github.com/Milad-Sarli
+X: https://x.com/JachobSarli
+
+## Languages
+
+- English: https://tekmil.dev/
+- Arabic: https://tekmil.dev/ar/
+- Persian: https://tekmil.dev/fa/
+
+## Services
+
+- Enterprise CRM and internal systems, including Filament admin panels
+- Headless e-commerce with Laravel/Filament and Next.js or SvelteKit storefronts
+- Custom web apps and MVP development for startups
+- High-performance APIs and related services
+- White-label Laravel and Next.js development for agencies
+- Arabic and Persian RTL web development
+
+## Case studies
+
+- Roham CRM: https://tekmil.dev/work/roham-crm/
+- Kral Mode: https://tekmil.dev/work/kral-mode/
+- Donyaye Bazr: https://tekmil.dev/work/donyaye-bazr/
+- Arezou Home: https://tekmil.dev/work/arezou-home/
+- Goglanco: https://tekmil.dev/work/goglanco/
+- Mehmankhane: https://tekmil.dev/work/mehmankhane/
+- Maktabler & Tekmil Academy: https://tekmil.dev/work/maktabler/
+- Shams Motahar Academy: https://tekmil.dev/work/shams-motahar/
+
+Arabic and Persian versions of each page live under /ar/ and /fa/.
