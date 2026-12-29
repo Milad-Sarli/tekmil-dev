@@ -98,8 +98,9 @@ export const PROJECTS: Project[] = [
     id: "shams-motahar",
     category: "platforms",
     image: "/projects/shams-motahar.webp",
-    previewHost: "shams.academy",
-    privateClient: true,
+    previewHost: "shamsmotahar.ir",
+    liveUrl: "https://shamsmotahar.ir",
+    privateClient: false,
   },
 ];
 
