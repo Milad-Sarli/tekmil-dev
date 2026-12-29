@@ -26,6 +26,7 @@ export const PROJECT_IDS = [
   "goglanco",
   "mehmankhane",
   "maktabler",
+  "shams-motahar",
 ] as const;
 export type ProjectId = (typeof PROJECT_IDS)[number];
 
@@ -91,6 +92,13 @@ export const PROJECTS: Project[] = [
     category: "platforms",
     image: "/projects/maktabler.webp",
     previewHost: "tekmil.ir",
+    privateClient: true,
+  },
+  {
+    id: "shams-motahar",
+    category: "platforms",
+    image: "/projects/shams-motahar.webp",
+    previewHost: "shams.academy",
     privateClient: true,
   },
 ];

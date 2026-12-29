@@ -207,6 +207,18 @@ export const en: Messages = {
         ],
         stack: ["Laravel 12", "Filament v4", "Inertia.js v2", "Svelte 5", "shadcn-svelte", "filament-shield"],
       },
+      "shams-motahar": {
+        name: "Shams Motahar Academy",
+        summary:
+          "Virtual seminary (hawza) school and Dar al-Ifta platform: class enrollment, tuition receipts, classrooms, timed online exams, report cards, and fatwa questions, with a Persian RTL interface.",
+        architecture: [
+          "Laravel 13 REST API with Sanctum token authentication, and roles for students, teachers, admins, Q&A moderators, and Dar al-Ifta staff.",
+          "SvelteKit frontend with Svelte 5 runes and Tailwind CSS 4. The same codebase ships as a website, a PWA, and a Capacitor mobile app.",
+          "Persian RTL interface with Jalali dates. Students request classes, upload tuition receipts for admin review, and join classrooms with session links, materials, homework, and chat.",
+          "Timed online exams with autosave, auto-submit, and anti-cheat signals, plus a grading workflow; report cards with term coefficients; Dar al-Ifta fatwa questions with tracking codes and a staff queue; a religious Q&A archive; announcements; and teacher salaries.",
+        ],
+        stack: ["Laravel 13", "Sanctum", "SvelteKit", "Svelte 5", "Tailwind CSS 4", "PWA", "Capacitor", "Jalali calendar"],
+      },
     },
   },
   stack: {
