@@ -3,8 +3,10 @@ import { useLanguage } from "../i18n/context";
 
 export function ProjectPreview({
   project,
+  priority = false,
 }: {
   project: Project;
+  priority?: boolean;
 }) {
   const { t } = useLanguage();
   const copy = t.work.projects[project.id];
@@ -26,7 +28,7 @@ export function ProjectPreview({
         alt={`${t.work.previewAlt} ${copy.name}`}
         width={1440}
         height={900}
-        loading="lazy"
+        loading={priority ? "eager" : "lazy"}
         decoding="async"
         className="aspect-[16/10] w-full object-cover object-top"
       />

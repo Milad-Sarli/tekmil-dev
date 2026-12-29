@@ -1,8 +1,9 @@
 import { CONTACT_EMAIL } from "../data";
 import { useLanguage } from "../i18n/context";
+import { sectionHref } from "../paths";
 
 export function Hero() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   return (
     <section id="top" className="relative overflow-hidden">
@@ -19,7 +20,7 @@ export function Hero() {
             <a href={`mailto:${CONTACT_EMAIL}`} className="btn btn-primary">
               {t.cta.startProject}
             </a>
-            <a href="#work" className="btn btn-ghost">
+            <a href={sectionHref(lang, "#work", true)} className="btn btn-ghost">
               {t.cta.selectedWork}
             </a>
           </div>

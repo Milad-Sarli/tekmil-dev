@@ -5,7 +5,6 @@ export type LanguageContextValue = {
   lang: Lang;
   dir: "ltr" | "rtl";
   t: Messages;
-  setLang: (lang: Lang) => void;
 };
 
 export const LanguageContext = createContext<LanguageContextValue | null>(null);

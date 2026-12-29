@@ -2,9 +2,10 @@ import type { Messages } from "./types";
 
 export const en: Messages = {
   meta: {
-    title: "Tekmil — Full-stack engineering studio",
+    title: "Tekmil | Laravel, Filament & Next.js Studio for RTL Sites",
     description:
-      "Tekmil is a full-stack engineering studio building custom web apps, enterprise CRMs, e-commerce platforms, and high-performance APIs for startups, agencies, and businesses in Europe, the Gulf, and worldwide.",
+      "Laravel, Filament and Next.js studio for agencies and startups. Filament admin panels, Arabic and Persian RTL sites, and MVP development.",
+    ogImageAlt: "Tekmil: Laravel, Filament and Next.js studio for Arabic and Persian RTL products",
   },
   a11y: {
     skip: "Skip to content",
@@ -34,8 +35,8 @@ export const en: Messages = {
   },
   hero: {
     kicker: "Full-stack engineering studio · tekmil.dev",
-    title: "Custom systems built to run in production.",
-    body: "Tekmil designs and ships custom web apps, enterprise CRMs, e-commerce platforms, and high-performance APIs for startups, agencies, and businesses in Europe, the Gulf, and worldwide.",
+    title: "Custom Laravel, Filament & Next.js systems, built for production.",
+    body: "Tekmil designs and ships Laravel, Filament, Next.js and SvelteKit products for agencies and startups, including Arabic and Persian RTL websites. Founded by Milad Sarli, with 10+ years of full-stack engineering.",
     directLine: "Direct line",
     stackKicker: "Delivery stack",
     production: "PRODUCTION",
@@ -103,7 +104,7 @@ export const en: Messages = {
   work: {
     kicker: "Selected work",
     title: "Systems already in use.",
-    body: "Live products and private client platforms. Open a case to inspect the architecture and stack.",
+    body: "Live products and private client platforms. Open a case study to inspect the architecture and stack.",
     filters: {
       all: "All",
       crm: "Enterprise & CRM",
@@ -122,6 +123,7 @@ export const en: Messages = {
     architecture: "Architecture",
     stack: "Stack",
     previewAlt: "Preview of",
+    caseStudy: "Case study",
     projects: {
       roham: {
         name: "Roham CRM",
@@ -311,8 +313,38 @@ export const en: Messages = {
       subject: "Project inquiry from",
     },
   },
+  agencies: {
+    kicker: "For agencies",
+    title: "White-label delivery for agency teams.",
+    body: "Agencies bring Tekmil in for white-label Laravel and Next.js development, Filament admin panels, and Arabic and Persian RTL implementation. Startups use the same path for MVP development.",
+    points: [
+      "White-label Laravel and Next.js development for agencies",
+      "Arabic and Persian RTL web development",
+      "Filament admin panels for operational teams",
+      "MVP development for startups",
+    ],
+  },
+  caseStudy: {
+    titleSuffix: "Case Study",
+    related: "Related work",
+    backToWork: "Back to work",
+    breadcrumbHome: "Home",
+    breadcrumbWork: "Work",
+    overview: "Overview",
+  },
+  notFound: {
+    kicker: "404",
+    title: "This page is not on tekmil.dev.",
+    body: "The URL does not match a published page. Continue from the English, Arabic, or Persian home page, or open the selected work.",
+    home: "Home",
+    work: "Selected work",
+    arabic: "العربية",
+    persian: "فارسی",
+  },
   footer: {
-    blurb: "Full-stack engineering studio. Custom web apps, CRMs, commerce, and APIs.",
+    blurb: "Full-stack engineering studio. Laravel, Filament, Next.js, and Arabic and Persian RTL products.",
     copyright: "© 2026 Tekmil · tekmil.dev",
+    github: "GitHub",
+    x: "X",
   },
 };

@@ -17,6 +17,7 @@ export type Messages = {
   meta: {
     title: string;
     description: string;
+    ogImageAlt: string;
   };
   a11y: {
     skip: string;
@@ -68,6 +69,7 @@ export type Messages = {
     architecture: string;
     stack: string;
     previewAlt: string;
+    caseStudy: string;
     projects: Record<
       ProjectId,
       {
@@ -128,8 +130,33 @@ export type Messages = {
       subject: string;
     };
   };
+  agencies: {
+    kicker: string;
+    title: string;
+    body: string;
+    points: string[];
+  };
+  caseStudy: {
+    titleSuffix: string;
+    related: string;
+    backToWork: string;
+    breadcrumbHome: string;
+    breadcrumbWork: string;
+    overview: string;
+  };
+  notFound: {
+    kicker: string;
+    title: string;
+    body: string;
+    home: string;
+    work: string;
+    arabic: string;
+    persian: string;
+  };
   footer: {
     blurb: string;
     copyright: string;
+    github: string;
+    x: string;
   };
 };

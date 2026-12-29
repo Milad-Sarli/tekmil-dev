@@ -1,26 +1,17 @@
-import { useMemo, useRef, useState } from "react";
-import { PROJECTS, WORK_FILTER_IDS, type ProjectId, type WorkFilter } from "../data";
+import { useMemo, useState } from "react";
+import { PROJECTS, WORK_FILTER_IDS, type WorkFilter } from "../data";
 import { useLanguage } from "../i18n/context";
-import { ProjectModal } from "./ProjectModal";
+import { casePath } from "../paths";
 import { ProjectPreview } from "./ProjectPreview";
 
 export function Work() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const [filter, setFilter] = useState<WorkFilter>("all");
-  const [activeId, setActiveId] = useState<ProjectId | null>(null);
-  const triggerRef = useRef<HTMLButtonElement | null>(null);
-
-  function closeModal() {
-    setActiveId(null);
-    window.requestAnimationFrame(() => triggerRef.current?.focus());
-  }
 
   const visible = useMemo(
     () => (filter === "all" ? PROJECTS : PROJECTS.filter((project) => project.category === filter)),
     [filter],
   );
-
-  const active = PROJECTS.find((project) => project.id === activeId) ?? null;
 
   return (
     <section id="work" className="border-t border-[var(--color-line)]">
@@ -57,12 +48,15 @@ export function Work() {
         <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {visible.map((project) => {
             const copy = t.work.projects[project.id];
+            const href = casePath(lang, project.id);
             return (
               <article
                 key={project.id}
                 className="flex flex-col rounded-2xl border border-[var(--color-line)] bg-[rgb(22_24_20_/_0.55)] p-4"
               >
-                <ProjectPreview project={project} />
+                <a href={href} className="block">
+                  <ProjectPreview project={project} />
+                </a>
                 <div className="flex flex-1 flex-col px-1 pb-1 pt-4">
                   <div className="flex items-center justify-between gap-3">
                     <p className="font-mono text-[0.68rem] tracking-[0.14em] text-[var(--color-amber)]">
@@ -74,21 +68,18 @@ export function Work() {
                       </span>
                     ) : null}
                   </div>
-                  <h3 className="mt-2 text-xl text-[var(--color-paper)]">{copy.name}</h3>
+                  <h3 className="mt-2 text-xl text-[var(--color-paper)]">
+                    <a href={href} className="hover:text-[var(--color-amber-2)]">
+                      {copy.name}
+                    </a>
+                  </h3>
                   <p className="mt-2 flex-1 text-sm leading-6 text-[var(--color-muted)]">
                     {copy.summary}
                   </p>
                   <div className="mt-5 flex flex-wrap gap-2">
-                    <button
-                      type="button"
-                      className="btn btn-ghost min-h-11 px-3 text-sm"
-                      onClick={(event) => {
-                        triggerRef.current = event.currentTarget;
-                        setActiveId(project.id);
-                      }}
-                    >
+                    <a href={href} className="btn btn-ghost min-h-11 px-3 text-sm">
                       {t.cta.viewArchitecture}
-                    </button>
+                    </a>
                     {project.liveUrl ? (
                       <a
                         href={project.liveUrl}
@@ -106,7 +97,6 @@ export function Work() {
           })}
         </div>
       </div>
-      <ProjectModal project={active} onClose={closeModal} />
     </section>
   );
 }

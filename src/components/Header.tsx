@@ -1,11 +1,18 @@
 import { useEffect, useState } from "react";
 import { NAV_HREFS } from "../data";
 import { useLanguage } from "../i18n/context";
+import { homePath, sectionHref } from "../paths";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { Mark } from "./Mark";
 
-export function Header() {
-  const { t } = useLanguage();
+export function Header({
+  pathname,
+  onHome,
+}: {
+  pathname: string;
+  onHome: boolean;
+}) {
+  const { lang, t } = useLanguage();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -46,7 +53,7 @@ export function Header() {
         {t.a11y.skip}
       </a>
       <div className="mx-auto flex h-[4.25rem] max-w-6xl items-center justify-between gap-3 px-5 sm:px-8">
-        <a href="#top" className="flex items-center gap-2.5 text-[var(--color-paper)]">
+        <a href={homePath(lang)} className="flex items-center gap-2.5 text-[var(--color-paper)]">
           <Mark className="h-8 w-8 text-[var(--color-amber)]" />
           <span className="display text-[1.35rem] leading-none tracking-[-0.04em]">Tekmil</span>
         </a>
@@ -55,7 +62,7 @@ export function Header() {
           {NAV_HREFS.map((link) => (
             <a
               key={link.href}
-              href={link.href}
+              href={sectionHref(lang, link.href, onHome)}
               className="text-sm text-[var(--color-muted)] transition-colors hover:text-[var(--color-paper)]"
             >
               {t.nav[link.key]}
@@ -64,8 +71,8 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3">
-          <LanguageSwitcher />
-          <a href="#contact" className="btn btn-primary hidden md:inline-flex">
+          <LanguageSwitcher pathname={pathname} />
+          <a href={sectionHref(lang, "#contact", onHome)} className="btn btn-primary hidden md:inline-flex">
             {t.cta.startProject}
           </a>
           <button
@@ -104,13 +111,13 @@ export function Header() {
           aria-label={t.a11y.mobileNav}
         >
           <div className="mb-4">
-            <LanguageSwitcher compact />
+            <LanguageSwitcher compact pathname={pathname} />
           </div>
           <div className="flex flex-col gap-1">
             {NAV_HREFS.map((link) => (
               <a
                 key={link.href}
-                href={link.href}
+                href={sectionHref(lang, link.href, onHome)}
                 className="rounded-lg px-2 py-3 text-lg text-[var(--color-paper)]"
                 onClick={() => setOpen(false)}
               >
@@ -118,7 +125,7 @@ export function Header() {
               </a>
             ))}
             <a
-              href="#contact"
+              href={sectionHref(lang, "#contact", onHome)}
               className="btn btn-primary mt-3"
               onClick={() => setOpen(false)}
             >
